@@ -1,0 +1,4 @@
+@EndUserText.label: 'Descrição: Service Def – JYPM Projects'
+define service ZUI_JYPM_PROJECTS {
+  expose ZC_JY_PROJECTS;
+}

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_VIEW" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD25V>
+    <VIEWNAME>ZJYPMVW_002</VIEWNAME>
+    <AS4LOCAL>A</AS4LOCAL>
+    <AGGTYPE>V</AGGTYPE>
+    <ROOTTAB>ZJYPMT_005</ROOTTAB>
+    <VIEWCLASS>C</VIEWCLASS>
+    <CUSTOMAUTH>A</CUSTOMAUTH>
+    <GLOBALFLAG>X</GLOBALFLAG>
+   </DD25V>
+   <DD26V_TABLE>
+    <DD26V>
+     <VIEWNAME>ZJYPMVW_002</VIEWNAME>
+     <TABNAME>ZJYPMT_005</TABNAME>
+     <TABPOS>0001</TABPOS>
+     <FORTABNAME>ZJYPMT_005</FORTABNAME>
+    </DD26V>
+   </DD26V_TABLE>
+   <DD27P_TABLE>
+    <DD27P>
+     <VIEWFIELD>MANDT</VIEWFIELD>
+     <TABNAME>ZJYPMT_005</TABNAME>
+     <FIELDNAME>MANDT</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>EQUIPE</VIEWFIELD>
+     <TABNAME>ZJYPMT_005</TABNAME>
+     <FIELDNAME>EQUIPE</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <RDONLY>S</RDONLY>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>USUARIO</VIEWFIELD>
+     <TABNAME>ZJYPMT_005</TABNAME>
+     <FIELDNAME>USUARIO</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>PERFIL</VIEWFIELD>
+     <TABNAME>ZJYPMT_005</TABNAME>
+     <FIELDNAME>PERFIL</FIELDNAME>
+    </DD27P>
+   </DD27P_TABLE>
+   <I18N_LANGS>
+    <LANGU>P</LANGU>
+   </I18N_LANGS>
+   <DD25_TEXTS>
+    <item>
+     <DDLANGUAGE>P</DDLANGUAGE>
+     <DDTEXT>DLM - Equipe Usuario</DDTEXT>
+    </item>
+   </DD25_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
